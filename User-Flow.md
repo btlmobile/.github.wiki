@@ -1,4 +1,4 @@
-# 🔄 User Flow
+# User Flow
 
 ## 1. Flow: Thả chai
 ```text
