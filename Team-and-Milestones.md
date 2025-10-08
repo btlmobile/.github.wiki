@@ -15,14 +15,15 @@
 
 | Mốc | Tuần | Nội dung |
 |------|------|----------|
-
+|MVP|5|Giao diện + core feature|
+|Beta|7|AI filter + deploy|
+|Final|9|Full chức năng|
 
 ---
 
-## Liên kết bổ sung (cần update link)
-- [GitHub Project Board](https://github.com/orgs/SeaWhisper/projects)  
-- [Survey Google Form](https://docs.google.com/forms/)  
-- [Prototype Figma](https://www.figma.com/)  
+## Liên kết bổ sung
+- [GitHub Project Board](https://github.com/orgs/btlmobile/projects/2)  
+- [Survey Google Form](https://forms.gle/fZcZ1LSY3Um9xiWs7)  
 
 ---
 
