@@ -12,10 +12,5 @@
 | **Key Partners** | CLB tâm lý học, Influencer sinh viên, cộng đồng Gen Z |
 | **Cost Structure** | Chi phí server, AI API, marketing và vận hành |
 
----
-
-![BMC Diagram](https://via.placeholder.com/800x500?text=SeaWhisper+Business+Model+Canvas)
-
----
 
 [⬅️ Market Research](Market-Research) | [➡️ MVP Features](MVP-Features)
