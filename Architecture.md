@@ -1,4 +1,4 @@
-# 🧩 System Architecture – SeaWhisper
+# System Architecture – SeaWhisper
 
 ## Tổng quan
 SeaWhisper sử dụng kiến trúc **microservices** kết hợp **AI sentiment analysis** để kiểm duyệt nội dung.
