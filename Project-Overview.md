@@ -29,10 +29,10 @@ SeaWhisper cho phép:
 ---
 
 ## Công nghệ sử dụng
-- **Frontend:** Flutter  
-- **Backend:** NestJS + MongoDB + Redis  
-- **Deployment:** Docker Compose + Nginx  
-- **AI Filter:** Perspective API / custom sentiment model  
+- **Frontend:** React Native
+- **Backend:** FastApi + MySQL
+- **Deployment:** Docker
+- **AI Filter:** Wrapper GPT 
 
 ---
 
