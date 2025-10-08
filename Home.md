@@ -6,7 +6,7 @@ SeaWhisper là một **ứng dụng chia sẻ ẩn danh** nơi người dùng c�
 
 ---
 
-## 🎯 Mục tiêu dự án
+## Mục tiêu dự án
 - Tạo không gian **ẩn danh nhưng an toàn, không phán xét**.  
 - Ứng dụng **AI Filter** để lọc nội dung tiêu cực.  
 - Thiết kế trải nghiệm nhẹ nhàng, thư giãn, giúp người dùng giải tỏa tâm trạng.  
@@ -14,12 +14,12 @@ SeaWhisper là một **ứng dụng chia sẻ ẩn danh** nơi người dùng c�
 
 ---
 
-## ⚓ Slogan
+## Slogan
 > *“Where your whispers find the sea.”*
 
 ---
 
-## 🔗 Điều hướng Wiki
+## Điều hướng Wiki
 - [Project Overview](Project-Overview)
 - [Market Research](Market-Research)
 - [Business Model Canvas](Business-Model-Canvas)
