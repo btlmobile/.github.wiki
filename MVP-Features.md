@@ -11,7 +11,6 @@ Xác định và ưu tiên các tính năng **cốt lõi (MVP)** để đảm b�
 |------------|--------|----------------|---------|
 | **Thả chai (Send Bottle)** | Người dùng viết tâm sự và gửi ra “biển” | 🟢 Cao | Core feature |
 | **Nhặt chai (Receive Bottle)** | Người khác ngẫu nhiên nhận chai để đọc | 🟢 Cao | Core feature |
-| **AI Filter** | Lọc nội dung toxic trước khi gửi đi | 🟢 Cao | Wrapper GPT |
 | **Phản hồi cảm xúc** | Gửi lại emoji/sticker thay vì bình luận | 🟡 Trung bình | MVP+ |
 | **Lưu chai đã nhận** | Xem lại tin đã gửi/nhận | 🟡 Trung bình | Optional |
 
@@ -23,7 +22,6 @@ Xác định và ưu tiên các tính năng **cốt lõi (MVP)** để đảm b�
 |:------:|:------:|-----------|
 | ⭐⭐⭐⭐ | ⭐⭐ | Thả chai |
 | ⭐⭐⭐⭐ | ⭐⭐ | Nhặt chai |
-| ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | AI Filter |
 | ⭐⭐⭐ | ⭐ | Phản hồi cảm xúc |
 | ⭐⭐ | ⭐ | Lưu chai |
 
