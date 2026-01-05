@@ -26,7 +26,7 @@ Phân tích các ứng dụng ẩn danh hiện có để xác định **khoảng
 
 ## Kết luận
 SeaWhisper định vị là:
-> “Ứng dụng ẩn danh hướng tới *emotional healing*, có AI filter và giao diện mang cảm xúc bình yên.”
+> “Ứng dụng ẩn danh hướng tới *emotional healing*, có filter và giao diện mang cảm xúc bình yên.”
 
 ---
 
