@@ -3,10 +3,8 @@
 ## 1. Flow: Thả chai
 ```text
 [Trang chủ] → [Thả chai] → [Nhập tâm sự] → [Gửi]
-                                   ↓
-                            [AI Filter kiểm tra nội dung]
-                                   ↓
-                           [Chai trôi ra biển]
+                                             ↓
+                                     [Chai trôi ra biển]
 ```
 ## 2. Flow: Nhặt chai
 ```text
