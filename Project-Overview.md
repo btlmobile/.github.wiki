@@ -16,21 +16,20 @@ SeaWhisper là ứng dụng **ẩn danh dạng “message in a bottle”** đư�
 SeaWhisper cho phép:
 - Gửi **bottle message ẩn danh** (text, audio, emoji).  
 - Nhận ngẫu nhiên bottle từ người khác và phản hồi nhẹ nhàng.  
-- Hệ thống **AI Filter + Moderator** đảm bảo nội dung lành mạnh.  
 - Giao diện “ocean-inspired”, tạo cảm giác **bình yên và thư giãn**.
 
 ---
 
 ## Mục tiêu dài hạn
 - Xây dựng cộng đồng nhỏ, **ẩn danh – an toàn – đồng cảm**.  
-- Tạo **AI gợi ý phản hồi cảm xúc** (Empathy Assistant).  
+- Tạo **AI gợi ý phản hồi cảm xúc và AI Filter** (Empathy Assistant).  
 - Triển khai **Freemium model** với gói “Bottle Themes”.
 
 ---
 
 ## Công nghệ sử dụng
 - **Frontend:** React Native
-- **Backend:** FastApi + MySQL
+- **Backend:** FastApi + Redis
 - **Deployment:** Docker
 - **AI Filter:** Wrapper GPT 
 
